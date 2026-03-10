@@ -1,0 +1,47 @@
+YOUR NAME
+your.email@example.com | +1 (555) 000-0000 | LinkedIn: linkedin.com/in/yourprofile | Location: New York, NY
+
+────────────────────────────────────────────────
+EDUCATION
+────────────────────────────────────────────────
+Bachelor of Science in Finance — University Name, City, State          May 20XX
+GPA: 3.8/4.0 | Relevant Coursework: Financial Modelling, Valuation, Corporate Finance, Derivatives
+
+────────────────────────────────────────────────
+EXPERIENCE
+────────────────────────────────────────────────
+Analyst — Investment Banking Division, Bank Name, New York, NY          Jun 20XX – Present
+• Built and maintained 3-statement financial models and DCF valuations for M&A transactions totalling $2.4B
+• Prepared pitch books, CIMs, and management presentations for 8 live deals across TMT and healthcare sectors
+• Conducted industry research and comparable company analysis to support buy-side and sell-side mandates
+• Coordinated due diligence processes with legal, accounting, and client teams across time zones
+
+Summer Analyst — Equity Research, Firm Name, New York, NY               Jun 20XX – Aug 20XX
+• Covered 5 mid-cap consumer discretionary companies; initiated coverage on 2 with Buy ratings
+• Modelled quarterly earnings estimates and updated valuation models after earnings releases
+• Assisted lead analyst in writing 15+ research notes and 2 initiating coverage reports
+
+Finance Intern — Corporate FP&A, Company Name, City, State             Jan 20XX – May 20XX
+• Supported monthly close process: variance analysis, budget vs. actual reporting for $150M P&L
+• Built automated Excel dashboard reducing monthly reporting time by 30%
+• Assisted in annual operating plan (AOP) preparation for 4 business units
+
+────────────────────────────────────────────────
+SKILLS & TOOLS
+────────────────────────────────────────────────
+Financial Modelling: DCF, LBO, M&A accretion/dilution, comps, precedent transactions
+Software: Excel (advanced, VBA), PowerPoint, Bloomberg Terminal, FactSet, Capital IQ, Python (pandas, numpy)
+Certifications: CFA Level I candidate | Series 79 (pending)
+Languages: English (native), Spanish (professional)
+
+────────────────────────────────────────────────
+ACTIVITIES & LEADERSHIP
+────────────────────────────────────────────────
+• Investment Club, University Name — Portfolio Manager: managed $50K paper portfolio, +12% vs S&P
+• Finance Society, University Name — Vice President of Events: organised 10+ speaker events per year
+
+────────────────────────────────────────────────
+NOTE TO USER
+────────────────────────────────────────────────
+Replace all placeholder text above with your real information before using this tool.
+Delete this NOTE section when done.

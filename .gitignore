@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+
+# Database (contains your personal data)
+applications.db
+
+# Exported files
+resume_*.txt
+cover_letter_*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
